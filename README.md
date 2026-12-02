@@ -5,7 +5,10 @@
 
 ## Демо-застосунок
 
+Відкрити інтерактивний вебзастосунок у Streamlit Community Cloud:
+[Аналіз моделей аерофритюрниць (Streamlit App)](https://airfryers-report-wtrk6lfqscqpxn3nuidhqh.streamlit.app)
 Онлайн-версія на Streamlit Community Cloud
+
 ## Як запустити
 
 Запуск вебзастосунку Streamlit:
