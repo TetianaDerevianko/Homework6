@@ -1,0 +1,42 @@
+# Результат запуску python main.py з кореня проєкту.
+
+Dreame Tasti Pro               5490.0    5.5л   1600      2
+Philips Airfryer XL            5990.0    6.2л   2000      1
+Bosch Series 6                 6490.0    7.2л   1800      1
+Cosori Dual Blaze              6990.0    6.4л   1750      2
+Ninja Foodi Max                8990.0    9.5л   2470      2
+TEFAL Grill EY922D             9490.0    9.0л   2700      2
+
+Середня вартість за кількістю нагрівачів:
+  - 1 нагрів:  5050.00 грн
+  - 2 нагріви: 7740.00 грн
+
+Попередження:
+  - рядок 9: некоректний формат значення: could not convert string to float: 'abc', пропущено
+  - рядок 10: некоректний формат значення: could not convert string to float: '', пропущено
+
+
+
+# Результат запуску програми з іншої папки, наприклад python Homework5\airfryers_report\main.py.Працює так само.
+
+Dreame Tasti Pro               5490.0    5.5л   1600      2
+Philips Airfryer XL            5990.0    6.2л   2000      1
+Bosch Series 6                 6490.0    7.2л   1800      1
+Cosori Dual Blaze              6990.0    6.4л   1750      2
+Ninja Foodi Max                8990.0    9.5л   2470      2
+TEFAL Grill EY922D             9490.0    9.0л   2700      2
+
+Середня вартість за кількістю нагрівачів:
+  - 1 нагрів:  5050.00 грн
+  - 2 нагріви: 7740.00 грн
+
+Попередження:
+  - рядок 9: некоректний формат значення: could not convert string to float: 'abc', пропущено
+  - рядок 10: некоректний формат значення: could not convert string to float: '', пропущено
+
+# Тимчасово перейменую файл даних і запукаю програму ще раз. Видається помилка:
+(.venv) PS с:...Lerning\first_project>  c:; cd 'c:..Lerning\first_project'; & 
+'c:...Lerning\first_project\.venv\Scripts\python.exe' 
+'c:....vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher' '61473' '--' 
+'c:...Lerning\first_project\Homework5\airfryers_report\main.py' 
+Помилка завантаження даних: Файл не знайдено: C:...Lerning\first_project\Homework5\airfryers_report\data\airfryers.csv

@@ -1,0 +1,12 @@
+model,capacity_l,power_w,heaters,max_temp_c,price_uah
+Cosori Dual Blaze,6.4,1750,2,205,6990.0
+Ninja Foodi Max,9.5,2470,2,240,8990.0
+Bosch Series 6,7.2,1800,1,200,6490.0
+Dreame Tasti Pro,5.5,1600,2,210,5490.0
+Philips Airfryer XL,6.2,2000,1,200,5990.0
+Tefal Easy Fry,4.2,1500,1,200,3990.0
+Xiaomi Smart Pro,4.0,1600,1,200,3490.0
+TEFAL Easy Fry Mega EY8618E0,7.5,2020,1,200,abc
+Bosch Serie 6 MAF671C0,,1800,1,210,4990.0
+Yoer Steam Air Fryer,0,1700,1,200,5290.0
+TEFAL Grill EY922D,9.0,2700,2,240,9490.0
